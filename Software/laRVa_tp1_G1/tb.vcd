@@ -235,7 +235,7 @@ $var wire 1 : rd $end
 $var wire 1 ; wr $end
 $var reg 32 &# aux [31:0] $end
 $var reg 32 '# contador [31:0] $end
-$var reg 1 Q flagtimer $end
+$var reg 1 Q flag_temp $end
 $upscope $end
 $scope module uart0 $end
 $var wire 1 % clk $end
